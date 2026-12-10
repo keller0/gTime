@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>世界时区</title>
+  <link rel="stylesheet" href="css/style.css?v=19">
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <h1>世界时区</h1>
+      <div class="clocks" id="readout" aria-live="polite">
+        <div class="clock local">
+          <b id="zoneName">尚未选择</b>
+          <strong id="placeTime">——:——:——</strong>
+          <em id="placeDate"></em>
+        </div>
+        <div class="clock mine">
+          <b id="mineZone">你的时间</b>
+          <strong id="mineTime">——:——:——</strong>
+          <em id="mineDate"></em>
+        </div>
+        <div class="clock utc">
+          <b>UTC</b>
+          <strong id="utcTime">——:——:——</strong>
+          <em id="utcDate"></em>
+        </div>
+      </div>
+    </header>
+    <div class="map-frame" id="frame">
+      <canvas id="base"></canvas>
+      <canvas id="hi"></canvas>
+      <div id="pills"></div>
+    </div>
+  </main>
+  <div id="tag" hidden></div>
+  <script src="data/zones.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
