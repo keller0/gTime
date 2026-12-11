@@ -1,3 +1,5 @@
+import "./style.css";
+
 (function () {
   const PASTELS = [
     "#e8b39a", "#efd089", "#c9d98a", "#9dceae", "#8fc9c3",
@@ -14,7 +16,7 @@
   const hiCtx = hi.getContext("2d");
 
   if (!window.TZ_ZONES || !window.TZ_ZONES.length) {
-    document.body.innerHTML = '<p class="fail">时区边界没有加载。请用本地服务器打开本目录，不要直接双击 HTML 文件。</p>';
+    document.body.innerHTML = '<p class="fail">时区边界没有加载。请确认 data/zones.js 能正常访问。</p>';
     throw new Error("TZ_ZONES missing");
   }
 
