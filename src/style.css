@@ -163,6 +163,16 @@ canvas {
   transform: translate(12px, 14px);
 }
 
+.disclaimer {
+  width: min(1180px, calc(100% - 32px));
+  margin: 12px auto 0;
+  padding: 0 4px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.5;
+  text-align: center;
+}
+
 .fail {
   margin: 48px auto;
   width: min(640px, calc(100% - 32px));
