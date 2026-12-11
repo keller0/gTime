@@ -706,11 +706,20 @@ import "./style.css";
     }
   });
 
-  buildPills();
-  requestAnimationFrame(layoutPills);
-  drawBase();
-  drawHi();
-  renderPanel(new Date());
+  function revealApp() {
+    buildPills();
+    layoutPills();
+    drawBase();
+    drawHi();
+    renderPanel(new Date());
+    requestAnimationFrame(function () {
+      requestAnimationFrame(function () {
+        document.documentElement.classList.add("is-ready");
+      });
+    });
+  }
+
+  revealApp();
 
   window.addEventListener("resize", function () {
     drawBase();

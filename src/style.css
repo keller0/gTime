@@ -38,6 +38,20 @@ button, input { font: inherit; color: inherit; }
   padding: 16px 0 18px;
 }
 
+html.is-ready .app {
+  visibility: visible;
+  animation: app-in 0.14s ease-out;
+}
+
+@keyframes app-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+html:not(.is-ready) #pills {
+  visibility: hidden;
+}
+
 .top {
   width: min(1180px, calc(100% - 32px));
   margin: 0 auto 8px;

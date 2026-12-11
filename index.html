@@ -3,7 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <link rel="preload" href="/data/zones.js" as="script">
   <title>世界时区</title>
+  <style>
+    html { background: #efe8dc; }
+    html:not(.is-ready) .app { visibility: hidden; }
+  </style>
 </head>
 <body>
   <main class="app">
@@ -35,7 +41,7 @@
     <p class="disclaimer">免责声明：地图上的国家与地区边界来自公开时区数据，仅供查看时间参考，不代表任何政治立场。本界面由 AI 辅助制作，较为简陋，不对内容准确性及由此引起的争议承担任何责任。</p>
   </main>
   <div id="tag" hidden></div>
-  <script src="/data/zones.js"></script>
+  <script defer src="/data/zones.js"></script>
   <script type="module" src="/src/main.js"></script>
 </body>
 </html>
